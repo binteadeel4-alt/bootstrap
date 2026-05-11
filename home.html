@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css//media.css" />
+  </head>
+  <style>
+    .myFont {
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 65px;
+    }
+    .myPara {
+      font-family: sans-serif;
+      font-size: 16px;
+    }
+    .myHead {
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+/* font-size: 20px; */
+    }
+    .myImg {
+      height: 80px;
+      width: 80px;
+    }
+    /* .relImg{
+      height: 440px ;
+      width: 400px;
+    }
+    .myDiv {
+
+    } */
+     .card-img-wrapper {
+  width: 100%;
+  height: 200px;           /* fixed area for images */
+  display: flex;
+  align-items: center;     /* center vertically */
+  justify-content: center; /* center horizontally */
+  background-color: #f8f9fa;
+  overflow: hidden;
+  border-radius: 0.75rem;  /* match card rounded corners */
+}
+
+.card-img-wrapper img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;     /* keep full image visible */
+}
+
+.card-body {
+  padding: 0.75rem 1rem;
+}
+
+.card-body h6 {
+  margin-bottom: 0.25rem;
+}
+
+.card-body p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+
+
+
+  </style>
+  <body>
+
+   <div class="container-fluid">
+      <section>
+      <div style="background: url('images/Decore.png') center/cover no-repeat;"> 
+        <div class="container">
+<nav class="navbar navbar-expand-sm bg-transparent navbar-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="images/Logo.png" alt="logo" class="img-fluid" style="width: 80px; height: 35px; "></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ms-auto ">
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="#">Destinations</a>
+        </li>
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="#">Hotels</a>
+        </li>
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="#">Flights</a>
+        </li>  
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="#">Bookings</a>
+        </li> 
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="#">Login</a>
+        </li> 
+        <button class="btn btn-transparent border" type="button">Sign up</button>
+        <li class="nav-item dropdown mx-3 ">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">En</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Ur</a></li>
+            <li><a class="dropdown-item" href="#">Ar</a></li>
+            <li><a class="dropdown-item" href="#">Tur</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="row m-4">
+<div class="col-lg-6">
+  <h6 class="text-danger fw-bold mt-5">BEST DESTINATIONS AROUND THE WORLD</h6>
+  <h1 class="text-dark fw-bold display-4" >Travel, enjoy <br> and live a new <br>and full life</h1>
+  <p class= "myPara">Built Wicket longer admire do barton vanity itself do in it. <br>Preferred to sportsmen it engrossed listening. Park gate <br> sell they west hard for the.</p>
+  <div class="w-60">
+  <div class="row w-70">
+    <div class="col-mb-4 col-sm-6">
+      <button class="btn btn-warning text-light shadow" type="button">Find out more</button>
+    </div>
+    <div class="col-2 col-sm-6 mb-4">
+      <button class="btn btn-danger rounded-circle p-2  shadow" type="button">▶</button>
+    </div>
+    <div class="col-6">
+      <p>Play Demo</p>
+    </div>
+
+  </div>
+  </div>
+</div>
+<div class="col-lg-6">
+  <img src="images/travel.png" alt="traveler image" class="img-fluid">
+</div>
+</div>
+</div>
+</section>
+
+<section class="text-center  py-4">
+  <div class="container">
+  <h6 class="text-uppercase text-muted">Category</h6>
+  <h1 class="fw-bold myHead mb-5">We Offer Best Services</h1>
+  <div class="row">
+  <div class="col-lg-3 col-md-6">
+    <div class="rounded-2 shadow bg-white py-5 mb-3">
+      <img src="images/Group 48.png" class="myImg">
+      <h6 class="fw-bold>">Calculated Weather</h6>
+      <p class="text-muted">Built Wicket longer <br> admire do barton vanity<br>itself do in it.</p>
+    </div>
+  </div>
+
+   <div class="col-lg-3 col-md-6">
+     <div class="rounded-2 shadow bg-white py-5 mb-32">
+      <img src="images/Group 49.png" class="myImg">
+      <h6 class="fw-bold>">Calculated Weather</h6>
+      <p class="text-muted">Built Wicket longer <br> admire do barton vanity<br>itself do in it.</p>
+    </div>
+   </div>
+    <div class="col-lg-3 col-md-6 col-sm-12"> <div class="rounded-2 shadow bg-white py-5 mb-3">
+      <img src="images/Group 50.png" class="myImg">
+      <h6 class="fw-bold>">Calculated Weather</h6>
+      <p class="text-muted">Built Wicket longer <br> admire do barton vanity<br>itself do in it.</p>
+    </div>
+  </div>
+  <div class="col-lg-3 col-md-6"> <div class="rounded-2 shadow bg-white py-5 mb-3">
+      <img src="images/Group 51.png" class="myImg">
+      <h6 class="fw-bold>">Calculated Weather</h6>
+      <p class="text-muted">Built Wicket longer <br> admire do barton vanity<br>itself do in it.</p>
+    </div>
+  </div>
+  </div>
+  </div>
+</section>
+
+<!-- <section class="py-5">
+  <div class="container">
+    <h6 class="text-uppercase text-muted text-center">Top Selling</h6>
+    <h1 class="fw-bold myHead mb-5 text-center">We Offer Best Services</h1>
+
+    <div class="row">
+    
+      <div class="col-md-4">
+        <div class="position-relative">
+          <img src="images/Rectangle 14.png" class="relImg img-fluid" alt="Trip to Rome">
+          <div class="rounded shadow bg-white p-2 w-100 position-absolute bottom-0 start-50 translate-middle" style="width: 250px;">
+              <h6 class="text-muted d-flex justify-content-between">
+              <span>Rome, Italy</span>
+              <span>$5.45k</span>
+              </h6>
+            <p>10 Days Trip</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4">
+        <div class="position-relative">
+          <img src="images/Rectangle 15.jpg" class="relImg" alt="Trip to London">
+          <div class="rounded shadow bg-white p-2 w-100 position-absolute bottom-0 start-50 translate-middle" style="width: 250px;">
+            <h6 class="text-muted d-flex justify-content-between">
+              <span>London, UK</span>
+              <span> $4.20k</span>
+            </h6>
+            <p>7 days trip</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4">
+        <div class="position-relative">
+          <img src="images/Rectangle 16.png" class="relImg" alt="Trip to Paris">
+          <div class="rounded shadow bg-white p-2 w-100 position-absolute bottom-0 start-50 translate-middle" style="width: 250px;">
+            <h6 class="text-muted d-flex justify-content-between">
+              <span>Full Europe</span>
+              <span> $15k</span>
+            </h6>
+            <p>28 days trip</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+<section class="py-5">
+<div class=" container">
+  <h6 class="text-uppercase text-muted text-center">Top Selling</h6>
+    <h1 class="fw-bold myHead mb-5 text-center">Top Destinations</h1>
+    <div class="row">
+      <div class="col-md-4">
+      <div class="card border-0 shadow-sm mb-4" >
+  <img class="card-img-top" src="images/image 16.jpg" alt="Card image" style="width: 100%; height: 350px ;">
+  <div class="card-body">
+    <h5>Rome, Italy <span class="float-end">$5.42k</span></h5>
+    <p class="text-muted mb-0">10 Days Trip</p>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+  <div class="card border-0 shadow-sm mb-4" >
+  <img class="card-img-top" src="images/image 15.jpg" alt="Card image" style="width: 100%; height: 350px ;">
+  <div class="card-body">
+    <h5>London, UK <span class="float-end">$4.42k</span></h5>
+    <p class="text-muted mb-0">12 Days Trip</p>
+  </div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card border-0 shadow-sm mb-4" >
+  <img class="card-img-top" src="images/image 14.jpg" alt="Card image" style="width: 100%; height: 350px ;">
+  <div class="card-body">
+    <h5>Full Europe <span class="float-end">$10k</span></h5>
+    <p class="text-muted mb-0">28 Days Trip</p>
+  </div>
+</div>
+</div>
+    </div>
+</div>
+</section>
+
+<section class="py-5 bg-light">
+<div class="container">
+<div class="row align-items-center">
+  <div class="col-md-6">
+    <h6 class="text-muted pb-2 ">Easy and Fast</h6>
+    <h1 class="fw-bold">Book your next trip <br>
+in 3 easy steps</h1>
+<div class="row py-3">
+  <div class=" col-2">
+    <button type="button" class="btn btn-warning"><i class="bi bi-square" style="font-size: 30px;"></i></button>
+
+  </div>
+  <div class="col-10">
+<h6>Choose Destination</h6>
+<p>Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. </p>
+  </div>
+</div>
+
+<div class="row py-3">
+  <div class=" col-2">
+    <button type="button" class="btn btn-warning"><i class="bi bi-apple-music" style="font-size: 30px;"></i></button>
+
+  </div>
+  <div class="col-10">
+<h6>Choose Destination</h6>
+<p>Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. </p>
+  </div>
+</div>
+
+<div class="row py-3">
+  <div class=" col-2">
+    <button type="button" class="btn btn-primary"><i class="bi bi-arrows-fullscreen" style="font-size: 30px;"></i></button>
+
+  </div>
+  <div class="col-10">
+<h6>Choose Destination</h6>
+<p>Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. </p>
+  </div>
+</div>
+  </div>
+  <div class="col-md-6">
+    <img src="images/my.png" style="width:100% ;height: 600px;">
+  </div>
+</div>
+</div>
+</section>
+<section class="py-5 bg-light text-center">
+<div class="container">
+<div style="background: url('images/Group\ 78.png') center/cover no-repeat; position: relative; height: 300px;"> 
+
+  <h3 class="text-muted fw-bold text-center p-5">Subscribe to get information, latest news and other <br>
+interesting offers about Jadoo</h3>
+  <form  action="/action_page.php" class="d-flex justify-content-center ">
+  
+    <input type="email" class="form-control w-50 me-5 py-3"  id="email" placeholder="Enter email" name="email">
+
+  <button type="submit" class="btn text-light fw-bold" style="background-color: #ff946d;">Subscribe</button>
+</form>
+<img src="images/Group 77.png" style="position: absolute; right: 5px; top: 5px; ">
+</div>
+</div>
+</section>
+
+
+<footer class="bg-light text-dark pt-5 pb-4">
+  <div class="container">
+    <div class="d-flex justify-content-between">
+      
+      
+      <div>
+        <h2 class="fw-bold" style="font-family:sans-serif">Jadoo.</h2>
+        <p>Book your trip in minutes, get full control for much longer.</p>
+      </div>
+
+      
+      <div>
+        <h3 class="fw-bold mb-3">Company</h3>
+        <p><a href="#" class="text-decoration-none text-dark">About</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Careers</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Mobile</a></p>
+      </div>
+
+      
+      <div>
+        <h3 class="fw-bold mb-3">Contact</h3>
+        <p><a href="#" class="text-decoration-none text-dark">Help/FAQ</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Press</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Affiliates</a></p>
+      </div>
+
+      
+      <div>
+        <h3 class="fw-bold mb-3">More</h3>
+        <p><a href="#" class="text-decoration-none text-dark">Airlinefees</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Airline</a></p>
+        <p><a href="#" class="text-decoration-none text-dark">Low fare tips</a></p>
+      </div>
+
+      
+      <div>
+        
+        <div class="mb-3">
+          <a href="#"><i class="bi bi-facebook fs-4 me-3"></i></a>
+          <a href="#"><i class="bi bi-instagram fs-4 me-3"></i></a>
+          <a href="#"><i class="bi bi-twitter fs-4"></i></a>
+        </div>
+        <h4 class="fw-bold mb-3">Discover our app</h4>
+        <a href="#"><img src="images/Google Play.png" alt="Get it on Play Store" class="me-2" style="height:40px;"></a>
+        <a href="#"><img src="images/Play Store.png" alt="Download on App Store" style="height:40px;"></a>
+      </div>
+
+    </div>
+  </div>
+
+  
+  <div class="text-center p-3 border-top">
+    © 2025 All rights reserved Jadoo.co
+  </div>
+</footer>
+
+    </div>
+   </div>
+  </body>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" ></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"  ></script>
+</html>
